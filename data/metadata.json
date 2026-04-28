@@ -1,0 +1,134 @@
+{
+  "28VW": {
+    "category": "A",
+    "length": 141,
+    "resolution": 1.09,
+    "deposit_date": "2026-02-23",
+    "organism": "Homo sapiens",
+    "method": "X-RAY DIFFRACTION",
+    "fold_or_signal": "beta-sandwich",
+    "ligand": null,
+    "description": "Human galectin-3 apo"
+  },
+  "10AF": {
+    "category": "A",
+    "length": 179,
+    "resolution": 1.25,
+    "deposit_date": "2026-01-08",
+    "organism": "Brugia malayi",
+    "method": "X-RAY DIFFRACTION",
+    "fold_or_signal": "beta-barrel",
+    "ligand": null,
+    "description": "Cyclophilin B (K5H/S166A mutant)"
+  },
+  "22FX": {
+    "category": "A",
+    "length": 182,
+    "resolution": 1.24,
+    "deposit_date": "2026-01-09",
+    "organism": "Mus musculus",
+    "method": "ELECTRON MICROSCOPY",
+    "fold_or_signal": "alpha-bundle",
+    "ligand": null,
+    "description": "Mouse heavy-chain apoferritin monomer"
+  },
+  "22FG": {
+    "category": "A",
+    "length": 122,
+    "resolution": 1.692,
+    "deposit_date": "2026-01-08",
+    "organism": "Schistosoma japonicum",
+    "method": "X-RAY DIFFRACTION",
+    "fold_or_signal": "alpha/beta",
+    "ligand": null,
+    "description": "TRP14 oxidized (thioredoxin fold)"
+  },
+  "9NFH": {
+    "category": "B",
+    "length": 164,
+    "resolution": 1.32,
+    "deposit_date": "2025-02-21",
+    "organism": "coryneform bacterium",
+    "method": "X-RAY DIFFRACTION",
+    "fold_or_signal": "idr_46res",
+    "longest_missing_stretch": 46,
+    "description": "Native cis-CaaD"
+  },
+  "21DC": {
+    "category": "B",
+    "length": 244,
+    "resolution": 1.2,
+    "deposit_date": "2025-12-09",
+    "organism": "Bacillus phage PM1",
+    "method": "X-RAY DIFFRACTION",
+    "fold_or_signal": "idr_37res",
+    "longest_missing_stretch": 37,
+    "description": "Poly-gamma-glutamate hydrolase"
+  },
+  "9W4W": {
+    "category": "B",
+    "length": 178,
+    "resolution": 1.39,
+    "deposit_date": "2025-08-01",
+    "organism": "Pyrococcus horikoshii",
+    "method": "X-RAY DIFFRACTION",
+    "fold_or_signal": "idr_29res",
+    "longest_missing_stretch": 29,
+    "description": "Transcription factor in complex with L-Ile"
+  },
+  "9VYY": {
+    "category": "B",
+    "length": 128,
+    "resolution": 1.45,
+    "deposit_date": "2025-07-21",
+    "organism": "Pyrococcus furiosus",
+    "method": "X-RAY DIFFRACTION",
+    "fold_or_signal": "idr_30res",
+    "longest_missing_stretch": 30,
+    "description": "UPF0235 PF1765"
+  },
+  "11QE": {
+    "category": "C",
+    "length": 170,
+    "resolution": 1.23,
+    "deposit_date": "2026-03-10",
+    "organism": "Homo sapiens",
+    "method": "X-RAY DIFFRACTION",
+    "fold_or_signal": "rossmann_gtpase",
+    "ligand": "GDP",
+    "description": "KRAS G12D/I55E + GDP"
+  },
+  "23SI": {
+    "category": "C",
+    "length": 129,
+    "resolution": 1.5,
+    "deposit_date": "2026-02-15",
+    "organism": "Gallus gallus",
+    "method": "X-RAY DIFFRACTION",
+    "fold_or_signal": "tim_barrel_like",
+    "ligand": "FER",
+    "description": "HEWL + trans-ferulic acid"
+  },
+  "12AK": {
+    "category": "C",
+    "length": 133,
+    "resolution": 1.37,
+    "deposit_date": "2026-03-23",
+    "organism": "Homo sapiens",
+    "method": "X-RAY DIFFRACTION",
+    "fold_or_signal": "beta_barrel_lipid",
+    "ligand": "A1CKY",
+    "description": "hCRBPII mutant + fluorophore TD-1V-6"
+  },
+  "11IF": {
+    "category": "C",
+    "length": 189,
+    "resolution": 1.51,
+    "deposit_date": "2026-02-25",
+    "organism": "Bordetella pertussis",
+    "method": "X-RAY DIFFRACTION",
+    "fold_or_signal": "lipid_binding",
+    "ligand": "PEF",
+    "description": "Exported phospholipid binding protein"
+  }
+}
